@@ -4,7 +4,7 @@
 
 I build security tools that help analysts detect, triage and investigate threats: log parsing, brute-force and phishing detection, and incident reporting.
 
-Currently: completing my M.S. in Cybersecurity (Virginia University of Science and Technology, 2026) and seeking entry-level SOC / cybersecurity analyst roles.
+Currently: Completed M.S. in Cybersecurity (Virginia University of Science and Technology, 2026) | Seeking entry-level SOC / cybersecurity analyst roles
 
 ## About me
 - **Focus:** SOC operations, threat detection, incident response, phishing analysis
