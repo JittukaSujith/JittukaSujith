@@ -1,4 +1,4 @@
-# Hi, I'm Sujith Kumar Jittuka \ Cybersecurity Engineer
+# Hi, I'm Sujith Kumar Jittuka | Cybersecurity Engineer
 
 ### Cybersecurity Engineer | Python · MITRE ATT&CK · Wireshark · Nmap
 
