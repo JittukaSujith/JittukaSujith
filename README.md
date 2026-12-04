@@ -1,6 +1,6 @@
 # Hi, I'm Sujith Kumar Jittuka | Cybersecurity Engineer
 
-### Cybersecurity Engineer | Python · MITRE ATT&CK · Wireshark · Nmap
+### Cybersecurity Engineer | MITRE ATT&CK · Wireshark · Nmap
 
 I build security tools that help analysts detect, triage and investigate threats: log parsing, brute-force and phishing detection, and incident reporting.
 
